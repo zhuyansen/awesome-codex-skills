@@ -99,16 +99,6 @@
   "file": "ningzimu__codex-ppt-skill.jpg",
   "still": "ningzimu__codex-ppt-skill.jpg"
  },
- "ningzimu/image-to-editable-ppt-skill": {
-  "repo": "ningzimu/image-to-editable-ppt-skill",
-  "url": "https://raw.githubusercontent.com/ningzimu/image-to-editable-ppt-skill/HEAD/assets/showcase-origin-investment-platform.png",
-  "alt": "投资平台信息图原图",
-  "score": 1.6,
-  "type": "image/png",
-  "bytes": 1558154,
-  "file": "ningzimu__image-to-editable-ppt-skill.jpg",
-  "still": "ningzimu__image-to-editable-ppt-skill.jpg"
- },
  "vinhhien112/img2obj": {
   "repo": "vinhhien112/img2obj",
   "url": "https://raw.githubusercontent.com/vinhhien112/img2obj/HEAD/assets/tower-ship-demo.png",
