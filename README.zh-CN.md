@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-**专为 OpenAI Codex 做的开源 skill、插件和工作流**:单个 skill、skill 合集、插件与 MCP、子 agent 工作流、跨 agent 桥接,以及 Codex 自身的周边工具。共 204 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+**专为 OpenAI Codex 做的开源 skill、插件和工作流**:单个 skill、skill 合集、插件与 MCP、子 agent 工作流、跨 agent 桥接,以及 Codex 自身的周边工具。共 204 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/codex-skills/](https://agentskillshub.top/best/codex-skills/)** · 每 8 小时刷新
 
@@ -91,8 +91,8 @@
 |---|---:|---|---|
 | [AgriciDaniel/chatgpt-seo](https://github.com/AgriciDaniel/chatgpt-seo) | 965 | 将页面、草稿或 SEO 导出内容转为 ChatGPT 中的有来源修复计划。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/chatgpt-seo/) |
 | [xiao24bei/xiaobei-skill](https://github.com/xiao24bei/xiaobei-skill) | 679 | Codex Skills 合集：Image to VBA、Academic Paper to PPT 等 AI 科研工作流。 | [SAFE](https://agentskillshub.top/skill/xiao24bei/xiaobei-skill/) |
-| [CloudWave818/ieee-skills](https://github.com/CloudWave818/ieee-skills) | 479 | 面向 IEEE 论文写作、润色、审稿、实验、图表、LaTeX、引用与阅读的 Codex skills。 | [SAFE](https://agentskillshub.top/skill/CloudWave818/ieee-skills/) |
-| [XliuXjianX/blender-production-skills](https://github.com/XliuXjianX/blender-production-skills) | 307 | Codex 的 Blender 生产级技能套件：建模、几何节点、模拟、材质、拓扑、场景验证与参考图重建。 | [SAFE](https://agentskillshub.top/skill/XliuXjianX/blender-production-skills/) |
+| [CloudWave818/ieee-skills](https://github.com/CloudWave818/ieee-skills) | 480 | 面向 IEEE 论文写作、润色、审稿、实验、图表、LaTeX、引用与阅读的 Codex skills。 | [SAFE](https://agentskillshub.top/skill/CloudWave818/ieee-skills/) |
+| [XliuXjianX/blender-production-skills](https://github.com/XliuXjianX/blender-production-skills) | 308 | Codex 的 Blender 生产级技能套件：建模、几何节点、模拟、材质、拓扑、场景验证与参考图重建。 | [SAFE](https://agentskillshub.top/skill/XliuXjianX/blender-production-skills/) |
 | [haorantang97/LabArt](https://github.com/haorantang97/LabArt) | 296 | Codex 原创视觉与艺术创作 skill 市集 | [SAFE](https://agentskillshub.top/skill/haorantang97/LabArt/) |
 | [feiskyer/codex-settings](https://github.com/feiskyer/codex-settings) | 247 | 为 Codex CLI 精选 skills、profiles 和配置模板，支持多模型、深度研究、图像生成和浏览器自动化。 | [SAFE](https://agentskillshub.top/skill/feiskyer/codex-settings/) |
 | [yokel1121/muyang-illustration-skills](https://github.com/yokel1121/muyang-illustration-skills) | 227 | Codex 的25种固定插画风格：9个 skill、提示词配方和视觉参考 | [SAFE](https://agentskillshub.top/skill/yokel1121/muyang-illustration-skills/) |
@@ -104,7 +104,7 @@
 | [jMerta/codex-skills](https://github.com/jMerta/codex-skills) | 133 | Codex CLI 技能目录 | [SAFE](https://agentskillshub.top/skill/jMerta/codex-skills/) |
 | [fivetaku/gptaku-plugins-codex](https://github.com/fivetaku/gptaku-plugins-codex) | 130 | Codex 原生 GPTaku 插件市场 | [SAFE](https://agentskillshub.top/skill/fivetaku/gptaku-plugins-codex/) |
 | [ReJeCtAll/ExpertTeam-Codex](https://github.com/ReJeCtAll/ExpertTeam-Codex) | 114 | 可安装到 ~/.codex，适用于 Codex CLI / Codex App 的 Skill 配置，含 3 个专家团、3 个单专家和 1 个总路由入口。 | [SAFE](https://agentskillshub.top/skill/ReJeCtAll/ExpertTeam-Codex/) |
-| [sechiro/VRCUdonSkills-for-Codex](https://github.com/sechiro/VRCUdonSkills-for-Codex) | 60 | VRCUdonSkills-for-Codex | [SAFE](https://agentskillshub.top/skill/sechiro/VRCUdonSkills-for-Codex/) |
+| [sechiro/VRCUdonSkills-for-Codex](https://github.com/sechiro/VRCUdonSkills-for-Codex) | 59 | VRCUdonSkills-for-Codex | [SAFE](https://agentskillshub.top/skill/sechiro/VRCUdonSkills-for-Codex/) |
 | [Immortalqx/my_codex_skills](https://github.com/Immortalqx/my_codex_skills) | 57 | 此仓库收集我个人用于可复用研究工作流的 Codex skills。 | [SAFE](https://agentskillshub.top/skill/Immortalqx/my_codex_skills/) |
 | [haibarazz/awesome-codex-research](https://github.com/haibarazz/awesome-codex-research) | 4 | Codex 科研工作流仓库，包含独立 Skill 和 Codex Plugin，涵盖 AutoDL 远程控制、实验管理、意图对齐和论文润色。 | [SAFE](https://agentskillshub.top/skill/haibarazz/awesome-codex-research/) |
 
@@ -131,11 +131,11 @@
 | [pengjunchi0/codex-visio-paper-figure-skill](https://github.com/pengjunchi0/codex-visio-paper-figure-skill) | 1.3k | 科研绘图skill、论文绘图skill：将图片转为可编辑格式，便于调整细节 | [SAFE](https://agentskillshub.top/skill/pengjunchi0/codex-visio-paper-figure-skill/) |
 | [cclank/lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) | 1.1k | 手绘动画架构图 Codex skill | [SAFE](https://agentskillshub.top/skill/cclank/lanshu-animated-architecture-diagram/) |
 | [Kappaemme-git/codex-startup-pressure-test-skill](https://github.com/Kappaemme-git/codex-startup-pressure-test-skill) | 995 | 用 Codex 严格检验创业想法，输出诊断、缺陷、竞争分析和两周 MVP 方向。 | [SAFE](https://agentskillshub.top/skill/Kappaemme-git/codex-startup-pressure-test-skill/) |
-| [joeseesun/qiaomu-goal-meta-skill](https://github.com/joeseesun/qiaomu-goal-meta-skill) | 912 | 将模糊或复杂的 Codex 任务转为明确的 /goal 命令，包含结果、验证、约束、边界、迭代策略和完成证据 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-goal-meta-skill/) |
-| [Kappaemme-git/codex-complexity-optimizer](https://github.com/Kappaemme-git/codex-complexity-optimizer) | 911 | 用于安全分析代码库复杂度并生成性能优化报告的 Codex skill | [SAFE](https://agentskillshub.top/skill/Kappaemme-git/codex-complexity-optimizer/) |
-| [Evianis/travel-photo-abstraction](https://github.com/Evianis/travel-photo-abstraction) | 814 | 源码可用的 Codex skill，用于将照片提炼为简约的编辑式抽象。 | [SAFE](https://agentskillshub.top/skill/Evianis/travel-photo-abstraction/) |
+| [joeseesun/qiaomu-goal-meta-skill](https://github.com/joeseesun/qiaomu-goal-meta-skill) | 911 | 将模糊或复杂的 Codex 任务转为明确的 /goal 命令，包含结果、验证、约束、边界、迭代策略和完成证据 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-goal-meta-skill/) |
+| [Kappaemme-git/codex-complexity-optimizer](https://github.com/Kappaemme-git/codex-complexity-optimizer) | 910 | 用于安全分析代码库复杂度并生成性能优化报告的 Codex skill | [SAFE](https://agentskillshub.top/skill/Kappaemme-git/codex-complexity-optimizer/) |
+| [Evianis/travel-photo-abstraction](https://github.com/Evianis/travel-photo-abstraction) | 813 | 源码可用的 Codex skill，用于将照片提炼为简约的编辑式抽象。 | [SAFE](https://agentskillshub.top/skill/Evianis/travel-photo-abstraction/) |
 | [HaichaoLihc/create-photo-flipbook-ui](https://github.com/HaichaoLihc/create-photo-flipbook-ui) | 713 | 用于使用用户提供的图片构建响应式 3D 照片翻页网站的 Codex skill | [SAFE](https://agentskillshub.top/skill/HaichaoLihc/create-photo-flipbook-ui/) |
-| [liyue-aigc/xianxia-visual-director](https://github.com/liyue-aigc/xianxia-visual-director) | 613 | Codex skill：电影感东方仙侠静帧、天界和天空巨型结构。 | [SAFE](https://agentskillshub.top/skill/liyue-aigc/xianxia-visual-director/) |
+| [liyue-aigc/xianxia-visual-director](https://github.com/liyue-aigc/xianxia-visual-director) | 615 | Codex skill：电影感东方仙侠静帧、天界和天空巨型结构。 | [SAFE](https://agentskillshub.top/skill/liyue-aigc/xianxia-visual-director/) |
 | [Pikapika260214/rw-consulting-ppt](https://github.com/Pikapika260214/rw-consulting-ppt) | 581 | 带可编辑选项的咨询演示文稿 skill，适用于 Codex | [SAFE](https://agentskillshub.top/skill/Pikapika260214/rw-consulting-ppt/) |
 | [TaiT-tt/tait-crt-interface-skill](https://github.com/TaiT-tt/tait-crt-interface-skill) | 572 | TaiT-CRT-Interface-Skill 是 Codex 图像生成 skill，可将人像、照片或文字描述转换为早期 CRT 计算机界面风格的复古插画。 | [SAFE](https://agentskillshub.top/skill/TaiT-tt/tait-crt-interface-skill/) |
 | [helloianneo/ian-xiaohei-scenes](https://github.com/helloianneo/ian-xiaohei-scenes) | 568 | Xiaohei 2.0 Codex skill：用于中文实物文章插图和长图故事图片 | [SAFE](https://agentskillshub.top/skill/helloianneo/ian-xiaohei-scenes/) |
@@ -144,9 +144,9 @@
 | [wnby/photo-relic-editorial](https://github.com/wnby/photo-relic-editorial) | 462 | 将真实照片转化为 Photo Relic 艺术作品的 Codex skill：真实照片配静谧的纸质记忆印件。 | [SAFE](https://agentskillshub.top/skill/wnby/photo-relic-editorial/) |
 | [Jane-xiaoer/paper-collage-ad-codex](https://github.com/Jane-xiaoer/paper-collage-ad-codex) | 429 | 用于完整剪纸拼贴广告制作的 Codex skill，支持本地 IndexTTS-2 声音克隆、动画、音频和 MP4 质检 | [SAFE](https://agentskillshub.top/skill/Jane-xiaoer/paper-collage-ad-codex/) |
 | [yuzhworkhard-wq/image-to-code](https://github.com/yuzhworkhard-wq/image-to-code) | 353 | 用于 750px 图像转代码重建和透明 PNG 切片的 Codex skill | [SAFE](https://agentskillshub.top/skill/yuzhworkhard-wq/image-to-code/) |
-| [LerSent001/holo-card](https://github.com/LerSent001/holo-card) | 345 | 支持视差和轮廓发光的分层全息卡片 Codex skill，可选 API 工作流 | [SAFE](https://agentskillshub.top/skill/LerSent001/holo-card/) |
+| [LerSent001/holo-card](https://github.com/LerSent001/holo-card) | 351 | 支持视差和轮廓发光的分层全息卡片 Codex skill，可选 API 工作流 | [SAFE](https://agentskillshub.top/skill/LerSent001/holo-card/) |
 | [zimo-xiao-zheng/godot-ui-integration](https://github.com/zimo-xiao-zheng/godot-ui-integration) | 343 | 用于根据已批准设计构建 Godot UI 的 Codex skill，提供编辑器可见场景和运行时视觉一致性检查。 | [SAFE](https://agentskillshub.top/skill/zimo-xiao-zheng/godot-ui-integration/) |
-| [AJbeckliy/detail-flow](https://github.com/AJbeckliy/detail-flow) | 329 | 用于规划、生成、审核和交付电商产品详情页的可复用 Codex skill。 | [SAFE](https://agentskillshub.top/skill/AJbeckliy/detail-flow/) |
+| [AJbeckliy/detail-flow](https://github.com/AJbeckliy/detail-flow) | 330 | 用于规划、生成、审核和交付电商产品详情页的可复用 Codex skill。 | [SAFE](https://agentskillshub.top/skill/AJbeckliy/detail-flow/) |
 | [laok775/jobflow-for-codex](https://github.com/laok775/jobflow-for-codex) | 325 | Codex 的 JobFlow：本地求职工作流插件 | [SAFE](https://agentskillshub.top/skill/laok775/jobflow-for-codex/) |
 | [Lucaswangzcx/literature-downloader-skill](https://github.com/Lucaswangzcx/literature-downloader-skill) | 316 | 用于学术文献检索、合法全文下载、可读报告和学生友好论文列表的中文 Codex skill。 | [SAFE](https://agentskillshub.top/skill/Lucaswangzcx/literature-downloader-skill/) |
 | [Brandon030722/ark-ui-skill](https://github.com/Brandon030722/ark-ui-skill) | 301 | 基于证据的 Codex skill，涵盖五类 Ark 相关 UI 和四种应用深度 | [SAFE](https://agentskillshub.top/skill/Brandon030722/ark-ui-skill/) |
@@ -156,9 +156,9 @@
 | [Ronnie2025/codex-ppt-skill](https://github.com/Ronnie2025/codex-ppt-skill) | 227 | 中文 toB 商业汇报的 Codex PPT 生图、元素重组与 SVG 拆解工作流 | [SAFE](https://agentskillshub.top/skill/Ronnie2025/codex-ppt-skill/) |
 | [michaelpersonal/goal-forge](https://github.com/michaelpersonal/goal-forge) | 220 | Codex skill：将粗略编码想法转化为 SPEC.md、GOAL.md 和 /goal-ready 合约。 | [SAFE](https://agentskillshub.top/skill/michaelpersonal/goal-forge/) |
 | [wwe-dog/ppt-image2-editable-rebuild](https://github.com/wwe-dog/ppt-image2-editable-rebuild) | 208 | 基于截图/参考图重建可编辑PPT的Codex skill：用image2/imagegen生成参考图，以局部截图保留视觉资产并重建可编辑元素。 | [SAFE](https://agentskillshub.top/skill/wwe-dog/ppt-image2-editable-rebuild/) |
+| [zhbi98/pcb-layout-design](https://github.com/zhbi98/pcb-layout-design) | 201 | Codex PCB Layout Skill：GPT-6 Astra/Sol × KiCad10 的 PCB 自动布线，涵盖通用规则、DDR/USB/CAN… | [SAFE](https://agentskillshub.top/skill/zhbi98/pcb-layout-design/) |
 | [izscc/cc2image](https://github.com/izscc/cc2image) | 200 | Codex 中文内容交互式生图 Skill：认知锚点拆图，49套内容风格、8套Logo/图标模式，支持封面、配图、系列主视觉和批量提示词。 | [SAFE](https://agentskillshub.top/skill/izscc/cc2image/) |
-| [zhbi98/pcb-layout-design](https://github.com/zhbi98/pcb-layout-design) | 199 | Codex PCB Layout Skill：GPT-6 Astra/Sol × KiCad10 的 PCB 自动布线，涵盖通用规则、DDR/USB/CAN… | [SAFE](https://agentskillshub.top/skill/zhbi98/pcb-layout-design/) |
-| [Cuimao777/eterna-image2image-skill](https://github.com/Cuimao777/eterna-image2image-skill) | 192 | 实验性双语 Codex skill，用于受 ETERNA 启发的 image2image 电影感色彩与构图。 | [SAFE](https://agentskillshub.top/skill/Cuimao777/eterna-image2image-skill/) |
+| [Cuimao777/eterna-image2image-skill](https://github.com/Cuimao777/eterna-image2image-skill) | 193 | 实验性双语 Codex skill，用于受 ETERNA 启发的 image2image 电影感色彩与构图。 | [SAFE](https://agentskillshub.top/skill/Cuimao777/eterna-image2image-skill/) |
 | [weeelin98/ResumeDom](https://github.com/weeelin98/ResumeDom) | 186 | 以证据为先的 Codex skill，用于审核、改写、定制和生成适合 ATS 读取的美国科技简历，面向计算机科学实习生和应届毕业生。 | [SAFE](https://agentskillshub.top/skill/weeelin98/ResumeDom/) |
 | [carolinaaafy/travel-memory-card-duo](https://github.com/carolinaaafy/travel-memory-card-duo) | 183 | Codex skill：输出成品旅行纪念卡及含相同六种图案的透明背景 PNG 贴纸图。 | [SAFE](https://agentskillshub.top/skill/carolinaaafy/travel-memory-card-duo/) |
 | [tao943/build-resume-portfolio-site](https://github.com/tao943/build-resume-portfolio-site) | 183 | 用于构建分阶段 React + Vite 简历和作品集网站的 Codex skill | [SAFE](https://agentskillshub.top/skill/tao943/build-resume-portfolio-site/) |
@@ -171,7 +171,7 @@
 | [DoraRabbitYan/personal-ip-image-pack](https://github.com/DoraRabbitYan/personal-ip-image-pack) | 134 | 用于生成可复用个人IP卡通图片包的 Codex skill。 | [SAFE](https://agentskillshub.top/skill/DoraRabbitYan/personal-ip-image-pack/) |
 | [GODGOD126/self-improving-for-codex](https://github.com/GODGOD126/self-improving-for-codex) | 134 | 基于 AGENTS.md、记忆和夜间复盘自动化的 Codex 原生自我改进 skill。 | [SAFE](https://agentskillshub.top/skill/GODGOD126/self-improving-for-codex/) |
 | [ExplosiveCoderflome/ani-book-skill](https://github.com/ExplosiveCoderflome/ani-book-skill) | 131 | 面向 Codex 的长篇中文小说创作 Skill：用可恢复的 Markdown 工作流管理灵感、规划、写作、审校和连续性。 | [SAFE](https://agentskillshub.top/skill/ExplosiveCoderflome/ani-book-skill/) |
-| [oldred-byte/ec-visual-skill](https://github.com/oldred-byte/ec-visual-skill) | 129 | 基于产品图和参考图制作电商视觉素材的 Codex skill | [SAFE](https://agentskillshub.top/skill/oldred-byte/ec-visual-skill/) |
+| [oldred-byte/ec-visual-skill](https://github.com/oldred-byte/ec-visual-skill) | 131 | 基于产品图和参考图制作电商视觉素材的 Codex skill | [SAFE](https://agentskillshub.top/skill/oldred-byte/ec-visual-skill/) |
 | [fangyuanopus/literature-report-ppt-builder](https://github.com/fangyuanopus/literature-report-ppt-builder) | 128 | 用于生成学术文献报告 PPT 的开源 Codex skill | [SAFE](https://agentskillshub.top/skill/fangyuanopus/literature-report-ppt-builder/) |
 | [FanPUYen/deep-reading-coach](https://github.com/FanPUYen/deep-reading-coach) | 121 | 用于深度阅读书籍和 PDF 的 Codex skill | [SAFE](https://agentskillshub.top/skill/FanPUYen/deep-reading-coach/) |
 | [zyz254009-crypto/script-to-shootable-storyboard](https://github.com/zyz254009-crypto/script-to-shootable-storyboard) | 121 | 剧本转可拍分镜 Skill，使用 Codex 开发，支持 Seedance、真人/混合制作与二次开发。 | [SAFE](https://agentskillshub.top/skill/zyz254009-crypto/script-to-shootable-storyboard/) |
@@ -179,8 +179,8 @@
 | [superpilot69/pdf-trad-to-simp-preserve-layout-kit](https://github.com/superpilot69/pdf-trad-to-simp-preserve-layout-kit) | 117 | PDF 繁体转简体转换工具包，含保留版式脚本、Codex skill 及示例源文件和输出 PDF。 | [SAFE](https://agentskillshub.top/skill/superpilot69/pdf-trad-to-simp-preserve-layout-kit/) |
 | [jaxxchen003/book-video-factory](https://github.com/jaxxchen003/book-video-factory) | 114 | 可移植的 Codex skill，用于可审计、注重版权的中文书评短视频工作流 | [SAFE](https://agentskillshub.top/skill/jaxxchen003/book-video-factory/) |
 | [LEON-gittech/Skill2Poster](https://github.com/LEON-gittech/Skill2Poster) | 113 | 用于学术海报生成的 Codex skills：通过 AI 设计稿将论文内容转为准确的 A0 HTML/PDF 海报。 | [SAFE](https://agentskillshub.top/skill/LEON-gittech/Skill2Poster/) |
-| [oil-oil/codex](https://github.com/oil-oil/codex) | 111 | 用于将编码任务委托给 Codex CLI 的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/oil-oil/codex/) |
 | [uigiuf/codex-visio-replica-workflow](https://github.com/uigiuf/codex-visio-replica-workflow) | 111 | 用于将参考图表重建为可编辑 Microsoft Visio 文件的 Codex skill | [SAFE](https://agentskillshub.top/skill/uigiuf/codex-visio-replica-workflow/) |
+| [oil-oil/codex](https://github.com/oil-oil/codex) | 110 | 用于将编码任务委托给 Codex CLI 的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/oil-oil/codex/) |
 | [BIAsia/voxel-icon](https://github.com/BIAsia/voxel-icon) | 108 | Voxel Icon — 30 个 PNG 图标和一个独立 Codex skill，适用于低密度等距体素艺术 | [SAFE](https://agentskillshub.top/skill/BIAsia/voxel-icon/) |
 | [cavoiie/fluent-cfd-skill](https://github.com/cavoiie/fluent-cfd-skill) | 108 | 用于 Ansys Fluent 和 PyFluent CFD 工作流的 Codex skill | [SAFE](https://agentskillshub.top/skill/cavoiie/fluent-cfd-skill/) |
 | [lisamsung/agent-meme-forge](https://github.com/lisamsung/agent-meme-forge) | 105 | Codex skill：将图片或文字概念制作成微信中文表情包，4个关键姿势生成16帧，文字不由模型绘制。 | [SAFE](https://agentskillshub.top/skill/lisamsung/agent-meme-forge/) |
@@ -190,10 +190,10 @@
 | [grp06/goalcraft](https://github.com/grp06/goalcraft) | 101 | 用于编写高质量 /goal 提示词的 Codex skill | [SAFE](https://agentskillshub.top/skill/grp06/goalcraft/) |
 | [See-Sol-Lab/private-house-code-v2.5](https://github.com/See-Sol-Lab/private-house-code-v2.5) | 95 | 让 Codex 少用 Token、避免复杂度且保持代码质量的约束 Skill | [SAFE](https://agentskillshub.top/skill/See-Sol-Lab/private-house-code-v2.5/) |
 | [uncle11/xfc-ip-all-png-template](https://github.com/uncle11/xfc-ip-all-png-template) | 95 | 可复用的 Codex skill 模板，用于使用用户定义的 IP 角色和配色制作简线文章插图。 | [SAFE](https://agentskillshub.top/skill/uncle11/xfc-ip-all-png-template/) |
-| [CheshireMew/Price-action-analysis](https://github.com/CheshireMew/Price-action-analysis) | 91 | 用于标注价格行为图表分析的 Codex skill | [SAFE](https://agentskillshub.top/skill/CheshireMew/Price-action-analysis/) |
+| [CheshireMew/Price-action-analysis](https://github.com/CheshireMew/Price-action-analysis) | 92 | 用于标注价格行为图表分析的 Codex skill | [SAFE](https://agentskillshub.top/skill/CheshireMew/Price-action-analysis/) |
 | [mengke-wang/zh-humanizer-literary](https://github.com/mengke-wang/zh-humanizer-literary) | 90 | 增强 Codex Skill 的中文去 AI 味与文采，让草稿更像人写。 | [SAFE](https://agentskillshub.top/skill/mengke-wang/zh-humanizer-literary/) |
+| [ACTAshui/sjtu-ppt-template-skill](https://github.com/ACTAshui/sjtu-ppt-template-skill) | 89 | 用于创建可编辑的上海交通大学风格 PowerPoint 演示文稿的 Codex skill | [SAFE](https://agentskillshub.top/skill/ACTAshui/sjtu-ppt-template-skill/) |
 | [xiaoTN/zelda-style-image-prompt](https://github.com/xiaoTN/zelda-style-image-prompt) | 89 | 用于编写《塞尔达传说》风格图像提示词的 Codex skill | [SAFE](https://agentskillshub.top/skill/xiaoTN/zelda-style-image-prompt/) |
-| [ACTAshui/sjtu-ppt-template-skill](https://github.com/ACTAshui/sjtu-ppt-template-skill) | 88 | 用于创建可编辑的上海交通大学风格 PowerPoint 演示文稿的 Codex skill | [SAFE](https://agentskillshub.top/skill/ACTAshui/sjtu-ppt-template-skill/) |
 | [luji12/daily-photo-playground](https://github.com/luji12/daily-photo-playground) | 82 | 将日常照片重构为3:4高饱和情绪化编辑海报的 Codex skill | [SAFE](https://agentskillshub.top/skill/luji12/daily-photo-playground/) |
 | [sudoHG/codex-reset-credits-skill](https://github.com/sudoHG/codex-reset-credits-skill) | 78 | Codex Skill 和 runbook：查询已存 Codex 重置额度及过期时间，支持安装或免安装一次性查询 | [SAFE](https://agentskillshub.top/skill/sudoHG/codex-reset-credits-skill/) |
 | [xiaomaxueshufen/data-analysis](https://github.com/xiaomaxueshufen/data-analysis) | 76 | Excel/CSV 数据分析 Codex skill，支持异动、漏斗、指标、AB 实验、因果、分层、贡献度、比率拆解和行业口径模板 | [SAFE](https://agentskillshub.top/skill/xiaomaxueshufen/data-analysis/) |
@@ -237,10 +237,10 @@
 | [icebird1998/scientific-illustrator](https://github.com/icebird1998/scientific-illustrator) | 1.1k | 通过 Codex/MCP 和 Designer-Drawer-Reviewer-Corrector 质量门制作可编辑的 PowerPoint 和 draw.i… | [SAFE](https://agentskillshub.top/skill/icebird1998/scientific-illustrator/) |
 | [chipfighter/codex-attachment-manager](https://github.com/chipfighter/codex-attachment-manager) | 851 | Codex 插件：选择随下条消息发送给模型的历史图片。未选图片变为占位符，任务继续并减少请求大小。 | [SAFE](https://agentskillshub.top/skill/chipfighter/codex-attachment-manager/) |
 | [TheGreenCedar/codex-autoresearch](https://github.com/TheGreenCedar/codex-autoresearch) | 841 | 用于在代码库中运行优化循环的 Codex 插件，适合针对可测量指标尝试多种改动。 | [SAFE](https://agentskillshub.top/skill/TheGreenCedar/codex-autoresearch/) |
-| [mengke-wang/xiaohongshu-ai-workbench](https://github.com/mengke-wang/xiaohongshu-ai-workbench) | 656 | 《小红书运营手册·AI工作台》：用于小红书运营的 Codex Skills | [SAFE](https://agentskillshub.top/skill/mengke-wang/xiaohongshu-ai-workbench/) |
-| [baskduf/FableCodex](https://github.com/baskduf/FableCodex) | 433 | 🗿 FableCodex 是一种按 Fable 方式规划的 Codex 风格编码 agent 工作流 | [SAFE](https://agentskillshub.top/skill/baskduf/FableCodex/) |
+| [mengke-wang/xiaohongshu-ai-workbench](https://github.com/mengke-wang/xiaohongshu-ai-workbench) | 657 | 《小红书运营手册·AI工作台》：用于小红书运营的 Codex Skills | [SAFE](https://agentskillshub.top/skill/mengke-wang/xiaohongshu-ai-workbench/) |
+| [baskduf/FableCodex](https://github.com/baskduf/FableCodex) | 434 | 🗿 FableCodex 是一种按 Fable 方式规划的 Codex 风格编码 agent 工作流 | [SAFE](https://agentskillshub.top/skill/baskduf/FableCodex/) |
 | [haiou-666/haiou-codex](https://github.com/haiou-666/haiou-codex) | 416 | 海鸥 codeX 版：面向 Codex 的本地增强配置包，包含自定义 AGENTS.md、模块化 Prompt 和专业 skill，提供中文技术交互与安全研究… | [SAFE](https://agentskillshub.top/skill/haiou-666/haiou-codex/) |
-| [gnipbao/codex-whiteboard-video-skill](https://github.com/gnipbao/codex-whiteboard-video-skill) | 354 | Codex 白板视频 Skill：调用 whiteboard-video-engine 将图片、SVG、线稿或脚本转为白板视频；仅含 SKILL.md 和 w… | [SAFE](https://agentskillshub.top/skill/gnipbao/codex-whiteboard-video-skill/) |
+| [gnipbao/codex-whiteboard-video-skill](https://github.com/gnipbao/codex-whiteboard-video-skill) | 355 | Codex 白板视频 Skill：调用 whiteboard-video-engine 将图片、SVG、线稿或脚本转为白板视频；仅含 SKILL.md 和 w… | [SAFE](https://agentskillshub.top/skill/gnipbao/codex-whiteboard-video-skill/) |
 | [duolahypercho/andrej-karpathy-skills](https://github.com/duolahypercho/andrej-karpathy-skills) | 306 | 面向 Codex 的 Karpathy 风格编码代理指南改编版 | [SAFE](https://agentskillshub.top/skill/duolahypercho/andrej-karpathy-skills/) |
 | [johnseth97/codex.nvim](https://github.com/johnseth97/codex.nvim) | 268 | Neovim 的 OpenAI Codex 插件 | [SAFE](https://agentskillshub.top/skill/johnseth97/codex.nvim/) |
 | [callstackincubator/codex-mobile-dev-plugin](https://github.com/callstackincubator/codex-mobile-dev-plugin) | 259 | 提升 Android 和 iOS 移动开发体验的 Codex 插件 | [SAFE](https://agentskillshub.top/skill/callstackincubator/codex-mobile-dev-plugin/) |
@@ -250,13 +250,13 @@
 | [alicankiraz1/CodexQB](https://github.com/alicankiraz1/CodexQB) | 179 | CodexQB 是用于仓库理解、规划、QA 审计和受控实现交接的 Codex 插件。 | [SAFE](https://agentskillshub.top/skill/alicankiraz1/CodexQB/) |
 | [cexll/codex-mcp-server](https://github.com/cexll/codex-mcp-server) | 177 | Codex MCP 服务器 | [SAFE](https://agentskillshub.top/skill/cexll/codex-mcp-server/) |
 | [kky42/codex-as-mcp](https://github.com/kky42/codex-as-mcp) | 175 | 将 codex CLI tool 转换为 MCP | [SAFE](https://agentskillshub.top/skill/kky42/codex-as-mcp/) |
-| [Xiangyu-CAS/codex-canvas](https://github.com/Xiangyu-CAS/codex-canvas) | 171 | Codex无限画布插件，支持图层分离和涂抹修改 | [SAFE](https://agentskillshub.top/skill/Xiangyu-CAS/codex-canvas/) |
+| [Xiangyu-CAS/codex-canvas](https://github.com/Xiangyu-CAS/codex-canvas) | 172 | Codex无限画布插件，支持图层分离和涂抹修改 | [SAFE](https://agentskillshub.top/skill/Xiangyu-CAS/codex-canvas/) |
 | [FYZAFH/mcp-codex-dev](https://github.com/FYZAFH/mcp-codex-dev) | 167 | Codex CLI 集成的 MCP Server，支持有状态的代码编写与审查工作流 | [SAFE](https://agentskillshub.top/skill/FYZAFH/mcp-codex-dev/) |
 | [darinkishore/codex_dspy](https://github.com/darinkishore/codex_dspy) | 165 | OpenAI Codex SDK 的 DSPy 模块，支持签名驱动的 agent 工作流 | [SAFE](https://agentskillshub.top/skill/darinkishore/codex_dspy/) |
 | [leonardsellem/codex-subagents-mcp](https://github.com/leonardsellem/codex-subagents-mcp) | 160 | 通过轻量 MCP server 为 Codex CLI 提供 reviewer、debugger、security 子代理，隔离上下文并注入 persona… | [SAFE](https://agentskillshub.top/skill/leonardsellem/codex-subagents-mcp/) |
 | [Nhahan/WebGPT](https://github.com/Nhahan/WebGPT) | 139 | 将任务委托给网页版 ChatGPT 的 Codex skill | [SAFE](https://agentskillshub.top/skill/Nhahan/WebGPT/) |
 | [Aqua-123/pstack-for-codex](https://github.com/Aqua-123/pstack-for-codex) | 137 | 基于 pstack 的 Codex 原生工程工作流，含 45 个 skill 和 23 个 Poteto Mode 操作手册。 | [SAFE](https://agentskillshub.top/skill/Aqua-123/pstack-for-codex/) |
-| [QIYU-JACKMAN/codexQIYU-image-workflow](https://github.com/QIYU-JACKMAN/codexQIYU-image-workflow) | 125 | 面向电商图片生产的 Codex 插件，提供八种工作流，支持 GPT Image 2 提示词优化、生成确认、逐图质检和失败续跑。 | [SAFE](https://agentskillshub.top/skill/QIYU-JACKMAN/codexQIYU-image-workflow/) |
+| [QIYU-JACKMAN/codexQIYU-image-workflow](https://github.com/QIYU-JACKMAN/codexQIYU-image-workflow) | 126 | 面向电商图片生产的 Codex 插件，提供八种工作流，支持 GPT Image 2 提示词优化、生成确认、逐图质检和失败续跑。 | [SAFE](https://agentskillshub.top/skill/QIYU-JACKMAN/codexQIYU-image-workflow/) |
 | [architectds/modeldock](https://github.com/architectds/modeldock) | 120 | 在 Codex 中保留一切并加入 DeepSeek，赋予其视觉、听觉、语音、网页搜索、记忆和 content-to-video skill。ModelDock… | [SAFE](https://agentskillshub.top/skill/architectds/modeldock/) |
 | [juew/Skill-Routing-Kit](https://github.com/juew/Skill-Routing-Kit) | 119 | Skill Routing Kit 是本地优先的 Codex 插件，提升 skill 和插件命中率，避免运行时路由层。 | [SAFE](https://agentskillshub.top/skill/juew/Skill-Routing-Kit/) |
 | [louchi1984-coder/deepseek-claude-code-worker-mcp](https://github.com/louchi1984-coder/deepseek-claude-code-worker-mcp) | 98 | DeepSeek V4 代码工作者 MCP，适用于 Codex Desktop，由 Claude Code 驱动 | [SAFE](https://agentskillshub.top/skill/louchi1984-coder/deepseek-claude-code-worker-mcp/) |
@@ -269,7 +269,7 @@
 | [Squirbie/im-not-ai-codex](https://github.com/Squirbie/im-not-ai-codex) | 74 | epoko77-ai/im-not-ai 的 Codex 插件移植版，用于韩文 AI 检测改写 | [SAFE](https://agentskillshub.top/skill/Squirbie/im-not-ai-codex/) |
 | [leonardsellem/codex-specialized-subagents](https://github.com/leonardsellem/codex-specialized-subagents) | 71 | MCP server，让 Codex 委托给隔离的 codex exec 子代理并自动选择仓库和全局 skill | [SAFE](https://agentskillshub.top/skill/leonardsellem/codex-specialized-subagents/) |
 | [atman-33/spec-for-codex](https://github.com/atman-33/spec-for-codex) | 67 | 用于规范驱动开发的 VS Code 扩展，集成 Codex CLI，可视化管理 specs、steering docs 和 prompts。 | [SAFE](https://agentskillshub.top/skill/atman-33/spec-for-codex/) |
-| [plastic-labs/codex-honcho](https://github.com/plastic-labs/codex-honcho) | 66 | OpenAI Codex 的 Honcho memory 插件——通过 Codex hooks 实现 harness 层集成 | [SAFE](https://agentskillshub.top/skill/plastic-labs/codex-honcho/) |
+| [plastic-labs/codex-honcho](https://github.com/plastic-labs/codex-honcho) | 67 | OpenAI Codex 的 Honcho memory 插件——通过 Codex hooks 实现 harness 层集成 | [SAFE](https://agentskillshub.top/skill/plastic-labs/codex-honcho/) |
 | [chiphoton/MiniMax-H3-Codex-Drama](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) | 65 | 🎬 Codex 优先的 MiniMax H3 视频制作插件：👤角色与🏙️场景设计、🧩分镜、🎞️ ComfyUI 生成、✂️后期制作和✅质检。 | [SAFE](https://agentskillshub.top/skill/chiphoton/MiniMax-H3-Codex-Drama/) |
 | [isLiuyx1/oh-my-folkstoryphoto](https://github.com/isLiuyx1/oh-my-folkstoryphoto) | 64 | Codex skill 和可选插件，用于制作自审的中国民间故事照片轮播，采用真实个人相册风格。 | [SAFE](https://agentskillshub.top/skill/isLiuyx1/oh-my-folkstoryphoto/) |
 | [robzilla1738/Codex-Workflows](https://github.com/robzilla1738/Codex-Workflows) | 63 | 面向 Codex 的工作流即代码编排 | [SAFE](https://agentskillshub.top/skill/robzilla1738/Codex-Workflows/) |
@@ -293,7 +293,7 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [donvito/codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator) | 1.8k | 在 Codex 中使用 Astra 或 Sol 作为编排器，Luna 作为子代理 | [SAFE](https://agentskillshub.top/skill/donvito/codex-astra-luna-orchestrator/) |
-| [monarchjuno/tradingcodex](https://github.com/monarchjuno/tradingcodex) | 384 | 将 Codex 变成你的投资工作流团队 | [SAFE](https://agentskillshub.top/skill/monarchjuno/tradingcodex/) |
+| [monarchjuno/tradingcodex](https://github.com/monarchjuno/tradingcodex) | 385 | 将 Codex 变成你的投资工作流团队 | [SAFE](https://agentskillshub.top/skill/monarchjuno/tradingcodex/) |
 | [YUTA-fywoo/chatgpt-web-workers](https://github.com/YUTA-fywoo/chatgpt-web-workers) | 329 | Codex桌面端免额外MCP/API密钥；Internal Chat省令牌。Astra协调1–6个Extra High Chats（大任务4–6），阶段发网页… | [SAFE](https://agentskillshub.top/skill/YUTA-fywoo/chatgpt-web-workers/) |
 | [Utopia-V/codex-deepseek-subagent](https://github.com/Utopia-V/codex-deepseek-subagent) | 220 | 在不替换 OpenAI 主 agent 的情况下，将 DeepSeek V4 Flash 作为原生 Codex 子 agent 运行。 | [SAFE](https://agentskillshub.top/skill/Utopia-V/codex-deepseek-subagent/) |
 | [PabloNAX/ultracode-skill](https://github.com/PabloNAX/ultracode-skill) | 199 | Codex 优先的动态编码工作流 Ultracode skill | [SAFE](https://agentskillshub.top/skill/PabloNAX/ultracode-skill/) |
@@ -316,7 +316,7 @@
 | [tudoumashu/ai-memory-skillpack](https://github.com/tudoumashu/ai-memory-skillpack) | 491 | 面向 Codex CLI 和 Claude Code 的项目记忆 skill | [SAFE](https://agentskillshub.top/skill/tudoumashu/ai-memory-skillpack/) |
 | [sendbird/cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex) | 242 | 在 Codex 中运行的开源插件，可用 Claude Code 和 Claude 模型进行审查、救援和可追踪的后台工作流。 | [SAFE](https://agentskillshub.top/skill/sendbird/cc-plugin-codex/) |
 | [TheGoat395/Codex-Skills](https://github.com/TheGoat395/Codex-Skills) | 141 | Codex 优先的 Agent Skills 库，涵盖前端、网站、动效、无障碍、QA 和交付流程。 | [SAFE](https://agentskillshub.top/skill/TheGoat395/Codex-Skills/) |
-| [eLyiN/codex-bridge](https://github.com/eLyiN/codex-bridge) | 123 | 通过官方 CLI 连接 AI agents 与 OpenAI 模型的轻量级 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/eLyiN/codex-bridge/) |
+| [eLyiN/codex-bridge](https://github.com/eLyiN/codex-bridge) | 124 | 通过官方 CLI 连接 AI agents 与 OpenAI 模型的轻量级 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/eLyiN/codex-bridge/) |
 | [zuharz/ccode-to-codex](https://github.com/zuharz/ccode-to-codex) | 75 | 将 Claude Code skills 和 agents 迁移为 Open AI Codex 原生 skills 和 agents，保留行为，自动分类风险、… | [SAFE](https://agentskillshub.top/skill/zuharz/ccode-to-codex/) |
 | [WenyuChiou/codex-delegate](https://github.com/WenyuChiou/codex-delegate) | 63 | 用于让 Claude Code 调用 Codex CLI，处理编码、多文件重构和基于 wrapper 的执行流程。 | [SAFE](https://agentskillshub.top/skill/WenyuChiou/codex-delegate/) |
 | [agency-ai-solutions/openai-codex-mcp](https://github.com/agency-ai-solutions/openai-codex-mcp) | 52 | 用于与 OpenAI Codex CLI 工具通信、调用并封装其 API 的 MCP 服务器。 | [SAFE](https://agentskillshub.top/skill/agency-ai-solutions/openai-codex-mcp/) |
@@ -330,8 +330,8 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) | 4.7k | OpenAI Codex 桌面端/CLI 管理工具，支持 Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理和 TOML 配置可… | [SAFE](https://agentskillshub.top/skill/yynxxxxx/Codex-X/) |
-| [CalebYcj/codex-rehome](https://github.com/CalebYcj/codex-rehome) | 469 | 在 Windows 和 Mac 上打包与恢复 Codex Desktop：对话、项目、skills、plugins 及重装备份。 | [SAFE](https://agentskillshub.top/skill/CalebYcj/codex-rehome/) |
-| [ChrisTitusTech/titus-ai](https://github.com/ChrisTitusTech/titus-ai) | 320 | Codex 和 AI 技能 | [SAFE](https://agentskillshub.top/skill/ChrisTitusTech/titus-ai/) |
+| [CalebYcj/codex-rehome](https://github.com/CalebYcj/codex-rehome) | 473 | 在 Windows 和 Mac 上打包与恢复 Codex Desktop：对话、项目、skills、plugins 及重装备份。 | [SAFE](https://agentskillshub.top/skill/CalebYcj/codex-rehome/) |
+| [ChrisTitusTech/titus-ai](https://github.com/ChrisTitusTech/titus-ai) | 322 | Codex 和 AI 技能 | [SAFE](https://agentskillshub.top/skill/ChrisTitusTech/titus-ai/) |
 | [douglasmonsky/codex-usage-tracker](https://github.com/douglasmonsky/codex-usage-tracker) | 197 | 本地优先的 MCP 工具和仪表盘，用于分析 Codex 的 token 使用、额度、成本、缓存和线程模式。 | [SAFE](https://agentskillshub.top/skill/douglasmonsky/codex-usage-tracker/) |
 | [Khalilzhang0825/boring-is-all-you-need](https://github.com/Khalilzhang0825/boring-is-all-you-need) | 167 | 无聊已足够：替代 Codex Desktop 的工作流，支持事务式迁移、仅审计托管钩子、基于风险的审查、范围限定的检查点提交和发布证据。 | [SAFE](https://agentskillshub.top/skill/Khalilzhang0825/boring-is-all-you-need/) |
 | [manhvann/codexkit](https://github.com/manhvann/codexkit) | 86 | 项目本地 Codex 工作区工具包，包含可复用的 skill、agent、hooks、计划、文档和辅助脚本，支持多仓库开发。 | [SAFE](https://agentskillshub.top/skill/manhvann/codexkit/) |
@@ -340,7 +340,7 @@
 | [herry2059/project-os-for-codex](https://github.com/herry2059/project-os-for-codex) | 23 | Codex 项目的开源控制平面：Git 上下文、可见的 agent 进度、限定范围的 MCP 访问、可恢复工作和安全交接。 | [SAFE](https://agentskillshub.top/skill/herry2059/project-os-for-codex/) |
 | [waynesutton/codex-sync-plugin](https://github.com/waynesutton/codex-sync-plugin) | 7 | 将 OpenAI Codex CLI 会话同步到 OpenSync 仪表盘，跟踪工具使用和 token 消耗 | [SAFE](https://agentskillshub.top/skill/waynesutton/codex-sync-plugin/) |
 
-**安全评级**是 Agent Skills Hub 对仓库 README 和安装步骤的评级。*待评级*表示目录还没评到它。
+**安全评级**是 AgentSkillsHub 对仓库 README 和安装步骤的评级。*待评级*表示目录还没评到它。
 
 预览图是各项目 README 里图片的缩小副本,只收录采用宽松许可证的项目,版权归原作者所有。来源和许可证见 [assets/previews/NOTICE.md](assets/previews/NOTICE.md)。如需移除请提 issue。
 
@@ -354,4 +354,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-13。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-15。
