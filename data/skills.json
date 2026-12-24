@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "source": "https://agentskillshub.top/best/codex-skills/",
  "kinds": [
   {
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "xiao24bei/xiaobei-skill",
    "path": null,
-   "stars": 673,
+   "stars": 674,
    "description": "小北在读研的 AI 科研工作流：以多 Agent 蜂群模式协同操作 PowerPoint，将科研参考图逐层重建为可编辑幻灯片。合集另含 Image to VBA 与论文转答辩 PPT。",
    "kind": "collection",
    "security_grade": "safe",
@@ -63,7 +63,7 @@
   {
    "repo_full_name": "CloudWave818/ieee-skills",
    "path": null,
-   "stars": 487,
+   "stars": 489,
    "description": "面向 IEEE 风格论文写作、润色、审稿、实验、图表、LaTeX、引用和论文阅读的 Codex skills。",
    "kind": "collection",
    "security_grade": "safe",
@@ -73,7 +73,7 @@
   {
    "repo_full_name": "XliuXjianX/blender-production-skills",
    "path": null,
-   "stars": 320,
+   "stars": 322,
    "description": "面向 Codex 的 Blender 生产级技能套件，包含原生建模、几何节点、模拟、材质、拓扑与场景验证，以及参考图重建工作流。",
    "kind": "collection",
    "security_grade": "safe",
@@ -114,7 +114,7 @@
    "repo_full_name": "Vieeeeeee/wibi-style",
    "path": null,
    "stars": 191,
-   "description": "74 installable visual-design skills for agent, with reusable Python tooling and versioned packages. Turn photos into artwork. Try online: style.abdc.online",
+   "description": "Wibi Style · 持续更新的 AI 照片风格库。选风格、上传照片，在线生成插画、胶片写真和立体玩偶。A growing collection of installable visual style skills for AI agents. Try 威比风格实验室 at https://style.abdc.design/",
    "kind": "collection",
    "security_grade": "safe",
    "language": "Python",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "moonlarry/codex-paper-skills",
    "path": null,
-   "stars": 189,
+   "stars": 190,
    "description": "Codex运行规范及写论文使用的多个skills",
    "kind": "collection",
    "security_grade": "safe",
@@ -223,7 +223,7 @@
   {
    "repo_full_name": "helloianneo/ian-xiaohei-illustrations",
    "path": null,
-   "stars": 13627,
+   "stars": 13641,
    "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
    "kind": "skill",
    "security_grade": "safe",
@@ -233,7 +233,7 @@
   {
    "repo_full_name": "ningzimu/codex-ppt-skill",
    "path": null,
-   "stars": 8658,
+   "stars": 8674,
    "description": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
    "kind": "skill",
    "security_grade": "safe",
@@ -243,7 +243,7 @@
   {
    "repo_full_name": "ningzimu/image-to-editable-ppt-skill",
    "path": null,
-   "stars": 3774,
+   "stars": 3777,
    "description": "Codex skill for converting slide images, PDFs, and image-based PPTX files into editable PowerPoint decks.",
    "kind": "skill",
    "security_grade": "safe",
@@ -253,7 +253,7 @@
   {
    "repo_full_name": "crazyykhllc-bit/CyberPPT",
    "path": null,
-   "stars": 2000,
+   "stars": 2001,
    "description": "一个用于生成高密度、可编辑、咨询风格 PowerPoint 的 Codex Skill，支持 SCR 叙事、风格确认和 PPTX 质量检查。",
    "kind": "skill",
    "security_grade": "safe",
@@ -263,7 +263,7 @@
   {
    "repo_full_name": "vibeforge1111/keep-codex-fast",
    "path": null,
-   "stars": 1620,
+   "stars": 1621,
    "description": "A backup-first Codex skill for keeping local Codex state fast, clean, and recoverable.",
    "kind": "skill",
    "security_grade": "safe",
@@ -273,7 +273,7 @@
   {
    "repo_full_name": "LunarXuan/image-prompt-reverse",
    "path": null,
-   "stars": 1581,
+   "stars": 1590,
    "description": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidelity AI image-to-prompt reverse-engineering Agent Skill.",
    "kind": "skill",
    "security_grade": "safe",
@@ -283,7 +283,7 @@
   {
    "repo_full_name": "Kappaemme-git/codex-first-customer-finder-skill",
    "path": null,
-   "stars": 1483,
+   "stars": 1488,
    "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
    "kind": "skill",
    "security_grade": "safe",
@@ -293,7 +293,7 @@
   {
    "repo_full_name": "pengjunchi0/codex-visio-paper-figure-skill",
    "path": null,
-   "stars": 1448,
+   "stars": 1453,
    "description": "科研绘图skill、论文绘图skill、图片转visio等可编辑格式，将生成图转化为论文可编辑图，便于作者调整绘图细节",
    "kind": "skill",
    "security_grade": "safe",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "joeseesun/qiaomu-goal-meta-skill",
    "path": null,
-   "stars": 912,
+   "stars": 913,
    "description": "Turn vague or complex Codex tasks into strong `/goal` commands with outcome, verification, constraints, boundaries, iteration policy, completion evide",
    "kind": "skill",
    "security_grade": "safe",
@@ -363,7 +363,7 @@
   {
    "repo_full_name": "liyue-aigc/xianxia-visual-director",
    "path": null,
-   "stars": 621,
+   "stars": 622,
    "description": "Codex Skill for cinematic Eastern xianxia stills, celestial realms and sky megastructures.",
    "kind": "skill",
    "security_grade": "safe",
@@ -413,7 +413,7 @@
   {
    "repo_full_name": "hi-nikola/hand-drawn-explainer-video-nikola",
    "path": null,
-   "stars": 545,
+   "stars": 547,
    "description": "中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画",
    "kind": "skill",
    "security_grade": "safe",
@@ -443,7 +443,7 @@
   {
    "repo_full_name": "LerSent001/holo-card",
    "path": null,
-   "stars": 362,
+   "stars": 364,
    "description": "A Codex skill for layered holographic cards with parallax, contour glow, and an optional API workflow",
    "kind": "skill",
    "security_grade": "safe",
@@ -483,7 +483,7 @@
   {
    "repo_full_name": "laok775/jobflow-for-codex",
    "path": null,
-   "stars": 328,
+   "stars": 329,
    "description": "JobFlow for Codex: a local job-search workflow plugin for Codex.",
    "kind": "skill",
    "security_grade": "safe",
@@ -493,7 +493,7 @@
   {
    "repo_full_name": "Lucaswangzcx/literature-downloader-skill",
    "path": null,
-   "stars": 324,
+   "stars": 326,
    "description": "A Chinese Codex skill for academic literature search, lawful full-text downloading, readable reports, and student-friendly paper lists.",
    "kind": "skill",
    "security_grade": "safe",
@@ -523,7 +523,7 @@
   {
    "repo_full_name": "yantoumu/adsense-site-auditor-skill",
    "path": null,
-   "stars": 279,
+   "stars": 280,
    "description": "Codex skill for exhaustive Google AdSense application readiness audits",
    "kind": "skill",
    "security_grade": "safe",
@@ -563,8 +563,8 @@
   {
    "repo_full_name": "zhbi98/pcb-layout-design",
    "path": null,
-   "stars": 218,
-   "description": "【Codex PCB Layout Skill】GPT-6  Astra/Sol x KiCad10. PCB 自动布线 Skill（涵盖通用规则，DDR，USB，CAN等各类接口的 ESD 器件泄放路径等专项规则）",
+   "stars": 219,
+   "description": "【Codex PCB Layout Skill】GPT-6.3  Astra/Sol x KiCad10. PCB 自动布线 Skill（涵盖通用规则，DDR，USB，CAN等各类接口的 ESD 器件泄放路径等专项规则）（2026.12.24验证）",
    "kind": "skill",
    "security_grade": "safe",
    "language": null,
@@ -593,7 +593,7 @@
   {
    "repo_full_name": "Cuimao777/eterna-image2image-skill",
    "path": null,
-   "stars": 195,
+   "stars": 196,
    "description": "Experimental bilingual Codex skill for ETERNA-inspired image2image cinematic color and composition.",
    "kind": "skill",
    "security_grade": "safe",
@@ -643,7 +643,7 @@
   {
    "repo_full_name": "tao943/build-resume-portfolio-site",
    "path": null,
-   "stars": 159,
+   "stars": 158,
    "description": "Codex skill for building staged React + Vite resume and portfolio sites",
    "kind": "skill",
    "security_grade": "safe",
@@ -693,7 +693,7 @@
   {
    "repo_full_name": "ExplosiveCoderflome/ani-book-skill",
    "path": null,
-   "stars": 137,
+   "stars": 140,
    "description": "Portable Agent Skill for long-form fiction in English and Chinese. Import half-written manuscripts, resume reading in batches, trace plot evidence, check continuity, revise selectively, and export verified books.",
    "kind": "skill",
    "security_grade": "safe",
@@ -703,7 +703,7 @@
   {
    "repo_full_name": "DoraRabbitYan/personal-ip-image-pack",
    "path": null,
-   "stars": 134,
+   "stars": 135,
    "description": "将本人或已获授权的人物照片，转化为可复用、可持续扩展的个人卡通 IP 资产。",
    "kind": "skill",
    "security_grade": "safe",
@@ -711,20 +711,20 @@
    "license": null
   },
   {
-   "repo_full_name": "GODGOD126/self-improving-for-codex",
+   "repo_full_name": "oldred-byte/ec-visual-skill",
    "path": null,
-   "stars": 134,
-   "description": "A Codex-native self-improving skill based on AGENTS.md, memories, and nightly review automation.",
+   "stars": 135,
+   "description": "Codex skill for e-commerce product visuals from product and reference images",
    "kind": "skill",
    "security_grade": "safe",
    "language": null,
    "license": "MIT"
   },
   {
-   "repo_full_name": "oldred-byte/ec-visual-skill",
+   "repo_full_name": "GODGOD126/self-improving-for-codex",
    "path": null,
    "stars": 134,
-   "description": "Codex skill for e-commerce product visuals from product and reference images",
+   "description": "A Codex-native self-improving skill based on AGENTS.md, memories, and nightly review automation.",
    "kind": "skill",
    "security_grade": "safe",
    "language": null,
@@ -773,7 +773,7 @@
   {
    "repo_full_name": "FanPUYen/deep-reading-coach",
    "path": null,
-   "stars": 116,
+   "stars": 115,
    "description": "A Codex skill for deep reading books and PDFs",
    "kind": "skill",
    "security_grade": "safe",
@@ -823,7 +823,7 @@
   {
    "repo_full_name": "oil-oil/codex",
    "path": null,
-   "stars": 110,
+   "stars": 109,
    "description": "把代码探索、实现、修复、评审和测试交给持久化编码 Agent，支持继续同一任务。",
    "kind": "skill",
    "security_grade": "safe",
@@ -863,7 +863,7 @@
   {
    "repo_full_name": "grp06/goalcraft",
    "path": null,
-   "stars": 101,
+   "stars": 100,
    "description": "A codex skill to write great /goal prompts ⭐️ star if you like it! ⭐️",
    "kind": "skill",
    "security_grade": "safe",
@@ -1223,7 +1223,7 @@
   {
    "repo_full_name": "Imbad0202/academic-research-skills-codex",
    "path": null,
-   "stars": 16050,
+   "stars": 16094,
    "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1233,7 +1233,7 @@
   {
    "repo_full_name": "leo-lilinxiao/codex-autoresearch",
    "path": null,
-   "stars": 3415,
+   "stars": 3419,
    "description": "Codex Autoresearch Skill — A self-directed iterative system for Codex that continuously cycles through: modify, verify, retain or discard, and repeat indefinitely. Inspired by Karpathy’s autoresearch concept.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1253,7 +1253,7 @@
   {
    "repo_full_name": "vinhhien112/img2obj",
    "path": null,
-   "stars": 1696,
+   "stars": 1698,
    "description": "Codex plugin that turns attached object images into code-only, animation-ready procedural Three.js models.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1273,7 +1273,7 @@
   {
    "repo_full_name": "icebird1998/scientific-illustrator",
    "path": null,
-   "stars": 1071,
+   "stars": 1073,
    "description": "Editable scientific figures in PowerPoint and draw.io via Codex/MCP with Designer-Drawer-Reviewer-Corrector quality gates.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1283,7 +1283,7 @@
   {
    "repo_full_name": "chipfighter/codex-attachment-manager",
    "path": null,
-   "stars": 940,
+   "stars": 972,
    "description": "Multimodal context management for long AI agent tasks. Codex and Claude Code can retrieve original images after compaction. Codex can also look up exact tool log lines. Reuse selected drafts across agents. Node.js SDK in preview.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1303,7 +1303,7 @@
   {
    "repo_full_name": "mengke-wang/xiaohongshu-ai-workbench",
    "path": null,
-   "stars": 666,
+   "stars": 668,
    "description": "《小红书运营手册 · AI工作台》: free Codex Skills for Xiaohongshu operations",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1393,7 +1393,7 @@
   {
    "repo_full_name": "guard22/opencode-multi-auth-codex",
    "path": null,
-   "stars": 185,
+   "stars": 186,
    "description": "OpenCode account routing, session controls, dashboard, and reliability tooling for Codex OAuth",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1493,7 +1493,7 @@
   {
    "repo_full_name": "QIYU-JACKMAN/codexQIYU-image-workflow",
    "path": null,
-   "stars": 128,
+   "stars": 130,
    "description": "电商生图工作流是一套面向跨境电商的 Codex 图片生产插件，提供快捷生成、主图与详情页、自定分批、一比一复刻、风格裂变、批量改尺寸、批量 SKU 和局部迁移八种工作流，支持 GPT Image 2 提示词优化、生成确认、逐图质检与失败续跑。  A Codex plugin for ecommerce image production, featuring eight workflows with GPT Image 2 prompt optimization, approval gates, per-image quality checks, and resumable generation.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1513,7 +1513,7 @@
   {
    "repo_full_name": "juew/Skill-Routing-Kit",
    "path": null,
-   "stars": 109,
+   "stars": 108,
    "description": "Skill Routing Kit 是一个本地优先的 Codex 插件，用来提升 skill 和插件的命中率，同时避免引入缓慢、强侵入的运行时路由层。",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1543,7 +1543,7 @@
   {
    "repo_full_name": "ScriptedAlchemy/pstack-codex",
    "path": null,
-   "stars": 85,
+   "stars": 86,
    "description": "Codex-native port of Lauren Tan's pstack: 47 skills, 23 playbooks, agent personas, multi-agent workflows, and Benny automation adapters. Includes a Codex marketplace and installer.",
    "kind": "plugin",
    "security_grade": "safe",
@@ -1973,7 +1973,7 @@
   {
    "repo_full_name": "yynxxxxx/Codex-X",
    "path": null,
-   "stars": 4703,
+   "stars": 4701,
    "description": "OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。",
    "kind": "tooling",
    "security_grade": "safe",
@@ -1983,7 +1983,7 @@
   {
    "repo_full_name": "CalebYcj/codex-rehome",
    "path": null,
-   "stars": 477,
+   "stars": 478,
    "description": "Offline Codex Desktop migration for Windows and macOS.",
    "kind": "tooling",
    "security_grade": "safe",
@@ -1993,7 +1993,7 @@
   {
    "repo_full_name": "ChrisTitusTech/titus-ai",
    "path": null,
-   "stars": 347,
+   "stars": 352,
    "description": "Antigravity Revamp with review loop skill",
    "kind": "tooling",
    "security_grade": "safe",
