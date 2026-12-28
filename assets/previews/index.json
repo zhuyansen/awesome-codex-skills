@@ -29,16 +29,6 @@
   "file": "cclank__lanshu-animated-architecture-diagram.gif",
   "still": "cclank__lanshu-animated-architecture-diagram.jpg"
  },
- "crazyykhllc-bit/CyberPPT": {
-  "repo": "crazyykhllc-bit/CyberPPT",
-  "url": "https://raw.githubusercontent.com/crazyykhllc-bit/CyberPPT/HEAD/assets/palette-samples/palette-01.png",
-  "alt": "Palette 01",
-  "score": 0.0,
-  "type": "image/png",
-  "bytes": 1506033,
-  "file": "crazyykhllc-bit__CyberPPT.jpg",
-  "still": "crazyykhllc-bit__CyberPPT.jpg"
- },
  "fangyuanopus/literature-report-ppt-builder": {
   "repo": "fangyuanopus/literature-report-ppt-builder",
   "url": "https://raw.githubusercontent.com/fangyuanopus/literature-report-ppt-builder/HEAD/docs/images/demo-slide-01-title.jpg",
@@ -108,16 +98,6 @@
   "bytes": 2680191,
   "file": "vinhhien112__img2obj.jpg",
   "still": "vinhhien112__img2obj.jpg"
- },
- "wiltonesten-web/codeximage-to-editable-ppt-v1": {
-  "repo": "wiltonesten-web/codeximage-to-editable-ppt-v1",
-  "url": "https://raw.githubusercontent.com/wiltonesten-web/codeximage-to-editable-ppt-v1/HEAD/examples/csh-nep-editable-slide/original-flattened-slide.png",
-  "alt": "原始扁平化科学演示幻灯片",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 2277899,
-  "file": "wiltonesten-web__codeximage-to-editable-ppt-v1.jpg",
-  "still": "wiltonesten-web__codeximage-to-editable-ppt-v1.jpg"
  },
  "wwe-dog/ppt-image2-editable-rebuild": {
   "repo": "wwe-dog/ppt-image2-editable-rebuild",
