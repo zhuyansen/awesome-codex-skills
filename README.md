@@ -320,6 +320,7 @@ On 2026-10-11 we installed 12 of these skills together in a throwaway sandbox an
 | [WenyuChiou/codex-delegate](https://github.com/WenyuChiou/codex-delegate) | 63 | Delegate bounded mechanical coding work to OpenAI Codex CLI via synchronous Bash/PowerShell wrappers with result contracts and supervisor acceptance… | [SAFE](https://agentskillshub.top/skill/WenyuChiou/codex-delegate/) |
 | [agency-ai-solutions/openai-codex-mcp](https://github.com/agency-ai-solutions/openai-codex-mcp) | 52 | An MCP server to communicated with, use, and wrap the API for the OpenAI Codex CLI tool. | [SAFE](https://agentskillshub.top/skill/agency-ai-solutions/openai-codex-mcp/) |
 | [w31r4/codex-mcp-go](https://github.com/w31r4/codex-mcp-go) | 48 | codex-mcp-go is a Go-based MCP (Model Context Protocol) server that serves as a bridge for Codex CLI, enabling various AI coding assistants (such as… | [SAFE](https://agentskillshub.top/skill/w31r4/codex-mcp-go/) |
+| [ReMynd](https://remyndai.com) | - | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | - |
 
 <a id="type-tooling"></a>
 ## 🛠 Tooling
