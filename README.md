@@ -329,6 +329,7 @@ On 2026-10-11 we installed 12 of these skills together in a throwaway sandbox an
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) | 4.7k | OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。 | [SAFE](https://agentskillshub.top/skill/yynxxxxx/Codex-X/) |
+| [Artificial-Persona/persona-pack](https://github.com/Artificial-Persona/persona-pack) | 1 | MIT zero-dependency CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex without drift | - |
 | [CalebYcj/codex-rehome](https://github.com/CalebYcj/codex-rehome) | 482 | Offline Codex Desktop migration for Windows and macOS. | [SAFE](https://agentskillshub.top/skill/CalebYcj/codex-rehome/) |
 | [ChrisTitusTech/titus-ai](https://github.com/ChrisTitusTech/titus-ai) | 355 | Antigravity Revamp with review loop skill | [SAFE](https://agentskillshub.top/skill/ChrisTitusTech/titus-ai/) |
 | [douglasmonsky/codex-usage-tracker](https://github.com/douglasmonsky/codex-usage-tracker) | 196 | Local-first MCP tools and dashboard for investigating Codex token usage, credits, costs, caching, and thread patterns. | [SAFE](https://agentskillshub.top/skill/douglasmonsky/codex-usage-tracker/) |
